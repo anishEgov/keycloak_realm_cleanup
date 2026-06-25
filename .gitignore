@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------------------
+# NEVER commit live data or secrets.
+# ---------------------------------------------------------------------------
+
+# Keycloak realm exports — contain client secrets, signing keys, SMTP creds, etc.
+*.json
+realm.json
+
+# Account DB dumps — contain emails / PII
+account_db.*
+
+# All generated data + run logs (live realm names, tenant UUIDs)
+data/
+logs/
+*.log
+*.out
+deleted_realm*.log
+failed_realm*.md
+realm.txt
+realm_count.txt
+
+# Local env / secrets
+.env
+*.token
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
